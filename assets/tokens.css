@@ -24,7 +24,6 @@
   /* Typography */
   --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-mono: "Geist Mono", ui-monospace, Menlo, monospace;
   --fs-display: clamp(54px, 8vw, 96px);
   --fs-h1: clamp(44px, 6vw, 68px);
   --fs-h2: clamp(36px, 4.4vw, 50px);

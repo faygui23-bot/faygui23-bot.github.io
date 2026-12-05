@@ -1,4 +1,4 @@
-/* FGA Innovations — shared behaviour: language switch, menu, logo draw-in, pointer glow, contact form.
+/* FGA Innovations — shared behaviour: language switch, menu, logo draw-in, contact form.
    Main pages exist twice (English, and a French twin under /fr/ linked with hreflang); the EN/FR
    switch moves between them. Other pages are bilingual in place: English lives in the HTML
    (data-i18n / data-i18n-html / data-i18n-attr, data-href-fr for links) and French comes from the
@@ -77,17 +77,6 @@
       sessionStorage.setItem("fga-logo-drawn", "1");
     }
   } catch (e) {}
-
-  /* Pointer glow on dark cards (precise pointers only) */
-  if (matchMedia("(hover: hover) and (pointer: fine)").matches) {
-    document.querySelectorAll(".glow-card").forEach(function (card) {
-      card.addEventListener("pointermove", function (e) {
-        var r = card.getBoundingClientRect();
-        card.style.setProperty("--mx", (e.clientX - r.left) + "px");
-        card.style.setProperty("--my", (e.clientY - r.top) + "px");
-      });
-    });
-  }
 
   /* Contact form: keep aria-invalid in step with :user-invalid, then open the visitor's email app */
   var form = document.getElementById("contact-form");
