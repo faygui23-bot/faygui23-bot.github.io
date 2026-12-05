@@ -22,9 +22,9 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Geist+Mono:wght@500&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/assets/tokens.css?v=20261106">
-<link rel="stylesheet" href="/assets/site.css?v=20261106">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/assets/tokens.css?v=20261205">
+<link rel="stylesheet" href="/assets/site.css?v=20261205">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://fga-innovations.com/#org", "name": "FGA Innovations Inc.", "url": "https://fga-innovations.com/", "logo": "https://fga-innovations.com/apple-touch-icon.png", "email": "info@fga-innovations.com", "areaServed": "Worldwide", "knowsLanguage": ["en", "fr"], "slogan": "Innovate. Enhance. Succeed.", "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "email": "info@fga-innovations.com", "availableLanguage": ["English", "French"]}, "knowsAbout": ["Website development", "Mobile app development", "Network administration", "Systems administration", "Microsoft 365", "IT support"]}</script>
 </head>
 <body>
@@ -53,8 +53,7 @@
     <div class="hero-visual" aria-hidden="true"><canvas id="sphere"></canvas></div>
     <div class="wrap hero-grid">
       <div>
-        <p class="label" data-i18n="hero.label">Services informatiques · Développement · Soutien</p>
-        <h1 id="hero-title" data-i18n-html="hero.title">Innover. Améliorer. <em>Réussir.</em></h1>
+        <h1 id="hero-title" data-i18n-html="hero.title">Innover. Améliorer. Réussir.</h1>
         <p class="lead" data-i18n="hero.lead">FGA Innovations conçoit vos sites web et applications, administre les réseaux et systèmes qui les font tourner, et accompagne votre équipe au quotidien. Un seul partenaire pour toute votre informatique.</p>
         <div class="hero-ctas">
           <a class="btn btn-accent" href="#contact" data-i18n="hero.cta1">Démarrer un projet</a>
@@ -62,21 +61,22 @@
         </div>
       </div>
     </div>
-    <div class="hero-foot"><div class="wrap"><span data-i18n="hero.f1">Sites web et applications</span><span data-i18n="hero.f2">Réseaux et systèmes</span><span data-i18n="hero.f3">Soutien informatique</span><span data-i18n="hero.f4">À distance, partout dans le monde</span><span>English · Français</span></div></div>
+    <div class="hero-foot"><div class="wrap">
+      <nav aria-label="Services"><a href="/fr/services/sites-web-applications" data-i18n="hero.f1">Sites web et applications</a><a href="/fr/services/reseaux-systemes" data-i18n="hero.f2">Réseaux et systèmes</a><a href="/fr/services/soutien-informatique" data-i18n="hero.f3">Soutien informatique</a></nav>
+      <p data-i18n="hero.f4">À distance, partout dans le monde, en français et en anglais</p>
+    </div></div>
   </section>
 
   <section class="section" id="services" aria-labelledby="services-title">
     <div class="wrap">
-      <div class="section-head reveal">
-        <p class="label" data-i18n="services.label">Ce que nous faisons</p>
-        <h2 id="services-title" data-i18n-html="services.title">Tout ce qui fait tourner votre entreprise, géré par <em>une seule équipe.</em></h2>
+      <div class="section-head">
+        <h2 id="services-title" data-i18n-html="services.title">Tout ce qui fait tourner votre entreprise, géré par une seule équipe.</h2>
       </div>
       <div class="services">
-        <article class="service reveal">
-          <span class="num">01</span>
+        <article class="service">
           <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 4l-4 16"/></svg><span data-i18n="s1.title">Sites web et applications</span></h3>
             <p class="desc" data-i18n="s1.desc">Des sites web rapides et modernes et des applications pour iPhone, iPad et Android, pensés pour grandir avec votre entreprise.</p>
-            <a class="link-quiet service-link" href="/fr/services/sites-web-applications"><span data-i18n="s1.more">Tout sur les sites web et applications</span> <span class="arrow" aria-hidden="true">→</span></a></div>
+            <a class="link-quiet service-link" href="/fr/services/sites-web-applications"><span data-i18n="s1.more">Tout sur les sites web et applications</span></a></div>
           <ul class="ticks">
           <li data-i18n="s1.b1">Sites d’entreprise et boutiques en ligne</li>
           <li data-i18n="s1.b2">Applications iOS et Android</li>
@@ -84,11 +84,10 @@
           <li data-i18n="s1.b4">Hébergement, domaines et maintenance</li>
           </ul>
         </article>
-        <article class="service reveal">
-          <span class="num">02</span>
+        <article class="service">
           <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"/></svg><span data-i18n="s2.title">Réseaux et systèmes</span></h3>
             <p class="desc" data-i18n="s2.desc">Nous concevons, sécurisons et administrons l’infrastructure dont votre équipe dépend chaque jour.</p>
-            <a class="link-quiet service-link" href="/fr/services/reseaux-systemes"><span data-i18n="s2.more">Tout sur les réseaux et systèmes</span> <span class="arrow" aria-hidden="true">→</span></a></div>
+            <a class="link-quiet service-link" href="/fr/services/reseaux-systemes"><span data-i18n="s2.more">Tout sur les réseaux et systèmes</span></a></div>
           <ul class="ticks">
           <li data-i18n="s2.b1">Réseau, Wi-Fi et pare-feu</li>
           <li data-i18n="s2.b2">Serveurs, cloud et Microsoft 365</li>
@@ -96,11 +95,10 @@
           <li data-i18n="s2.b4">Sauvegardes et plan de reprise</li>
           </ul>
         </article>
-        <article class="service reveal">
-          <span class="num">03</span>
+        <article class="service">
           <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/><path d="M19 19c0 1.5-2 2.5-5 2.5"/></svg><span data-i18n="s3.title">Soutien informatique</span></h3>
             <p class="desc" data-i18n="s3.desc">De vraies personnes qui répondent, réparent et préviennent les pannes, pour que votre équipe reste productive.</p>
-            <a class="link-quiet service-link" href="/fr/services/soutien-informatique"><span data-i18n="s3.more">Tout sur le soutien informatique</span> <span class="arrow" aria-hidden="true">→</span></a></div>
+            <a class="link-quiet service-link" href="/fr/services/soutien-informatique"><span data-i18n="s3.more">Tout sur le soutien informatique</span></a></div>
           <ul class="ticks">
           <li data-i18n="s3.b1">Centre d’assistance pour votre personnel</li>
           <li data-i18n="s3.b2">Soutien à distance, où que travaille votre équipe</li>
@@ -114,64 +112,60 @@
 
   <section class="section section-paper" id="approach" aria-labelledby="approach-title">
     <div class="wrap">
-      <div class="section-head reveal">
-        <p class="label" data-i18n="approach.label">Notre méthode</p>
-        <h2 id="approach-title" data-i18n-html="approach.title">De la première idée au <em>soutien quotidien.</em></h2>
+      <div class="section-head">
+        <h2 id="approach-title" data-i18n-html="approach.title">De la première idée au soutien quotidien.</h2>
       </div>
       <ol class="steps">
-        <li class="reveal"><span class="num">01</span><h3 data-i18n="st1.title">Écouter</h3><p data-i18n="st1.desc">Nous comprenons votre activité et ce qui vous freine.</p></li>
-        <li class="reveal"><span class="num">02</span><h3 data-i18n="st2.title">Planifier</h3><p data-i18n="st2.desc">Une proposition claire : portée, échéancier et prix, avant le début des travaux.</p></li>
-        <li class="reveal"><span class="num">03</span><h3 data-i18n="st3.title">Réaliser</h3><p data-i18n="st3.desc">Nous livrons, testons et mettons en ligne, avec une documentation qui vous appartient.</p></li>
-        <li class="reveal"><span class="num">04</span><h3 data-i18n="st4.title">Accompagner</h3><p data-i18n="st4.desc">Nous restons là pour entretenir, surveiller et aider votre équipe.</p></li>
+        <li><span class="num">1</span><h3 data-i18n="st1.title">Écouter</h3><p data-i18n="st1.desc">Nous comprenons votre activité et ce qui vous freine.</p></li>
+        <li><span class="num">2</span><h3 data-i18n="st2.title">Planifier</h3><p data-i18n="st2.desc">Une proposition claire : portée, échéancier et prix, avant le début des travaux.</p></li>
+        <li><span class="num">3</span><h3 data-i18n="st3.title">Réaliser</h3><p data-i18n="st3.desc">Nous livrons, testons et mettons en ligne, avec une documentation qui vous appartient.</p></li>
+        <li><span class="num">4</span><h3 data-i18n="st4.title">Accompagner</h3><p data-i18n="st4.desc">Nous restons là pour entretenir, surveiller et aider votre équipe.</p></li>
       </ol>
     </div>
   </section>
 
   <section class="section on-dark" id="apps" aria-labelledby="apps-title">
     <div class="wrap">
-      <div class="section-head reveal">
-        <p class="label" data-i18n="apps.label">Nos applications</p>
-        <h2 id="apps-title" data-i18n-html="apps.title">Nous créons et publions aussi nos <em>propres applications.</em></h2>
+      <div class="section-head">
+        <h2 id="apps-title" data-i18n-html="apps.title">Nous créons et publions aussi nos propres applications.</h2>
         <p data-i18n="apps.sub">Le même soin entre dans chaque projet client.</p>
       </div>
-      <div class="app-strip">
-        <a class="glow-card app-mini reveal" href="/fr/apps#dumuni-yala"><span class="icon"><img src="/assets/apps/dumuni-yala.png" alt="" width="96" height="96"></span><div class="txt"><h3>Dumuni Yala</h3><p data-i18n="m.dy">Trouvez et contactez des restaurants près de vous, partout dans le monde.</p></div><span class="status status-live" data-i18n="st.live">Sur l’App Store</span></a>
-        <a class="glow-card app-mini reveal" href="/fr/apps#carnet-boutique"><span class="icon"><img src="/assets/apps/carnet-boutique.png" alt="" width="96" height="96"></span><div class="txt"><h3>Carnet Boutique</h3><p data-i18n="m.cb">Un carnet de crédit numérique pour les boutiques.</p></div><span class="status status-live" data-i18n="st.live">Sur l’App Store</span></a>
-        <a class="glow-card app-mini reveal" href="/fr/apps#aventurier-k"><span class="icon"><img src="/assets/apps/aventurier-k.png" alt="" width="96" height="96"></span><div class="txt"><h3>Aventurier K</h3><p data-i18n="m.ak">La géographie en aventure pour les 5 à 10 ans, avec K le dinosaure.</p></div><span class="status status-live" data-i18n="st.live">Sur l’App Store</span></a>
-        <a class="glow-card app-mini reveal" href="/fr/apps#revise"><span class="icon tile-rv" aria-hidden="true">R</span><div class="txt"><h3>Révise</h3><p data-i18n="m.rv">Préparation aux examens, hors ligne.</p></div><span class="status status-soon" data-i18n="st.soon">Bientôt disponible</span></a>
-        <a class="glow-card app-mini reveal" href="/fr/apps#yenni"><span class="icon"><img src="/assets/apps/yenni.png" alt="" width="96" height="96"></span><div class="txt"><h3>Yenni</h3><p data-i18n="m.yn">L’histoire du Burkina Faso pour les enfants, racontée par la princesse Yennega.</p></div><span class="status status-soon" data-i18n="st.soon">Bientôt disponible</span></a>
-      </div>
-      <p class="section-foot"><a class="link-quiet" href="/fr/apps"><span data-i18n="apps.more">Découvrir toutes nos applications</span> <span class="arrow" aria-hidden="true">→</span></a></p>
+      <ul class="shelf" role="list">
+        <li><a class="shelf-app" href="/fr/apps#dumuni-yala"><span class="icon"><img src="/assets/apps/dumuni-yala.png" alt="" width="96" height="96"></span><span class="shelf-name">Dumuni Yala</span><span class="shelf-desc" data-i18n="m.dy">Trouvez et contactez des restaurants près de vous, partout dans le monde.</span><span class="shelf-status live" data-i18n="st.live">Sur l’App Store</span></a></li>
+        <li><a class="shelf-app" href="/fr/apps#carnet-boutique"><span class="icon"><img src="/assets/apps/carnet-boutique.png" alt="" width="96" height="96"></span><span class="shelf-name">Carnet Boutique</span><span class="shelf-desc" data-i18n="m.cb">Un carnet de crédit numérique pour les boutiques.</span><span class="shelf-status live" data-i18n="st.live">Sur l’App Store</span></a></li>
+        <li><a class="shelf-app" href="/fr/apps#aventurier-k"><span class="icon"><img src="/assets/apps/aventurier-k.png" alt="" width="96" height="96"></span><span class="shelf-name">Aventurier K</span><span class="shelf-desc" data-i18n="m.ak">La géographie en aventure pour les 5 à 10 ans, avec K le dinosaure.</span><span class="shelf-status live" data-i18n="st.live">Sur l’App Store</span></a></li>
+        <li><a class="shelf-app" href="/fr/apps#revise"><span class="icon"><img src="/assets/apps/revise.png" alt="" width="96" height="96"></span><span class="shelf-name">Révise</span><span class="shelf-desc" data-i18n="m.rv">Préparation aux examens, hors ligne.</span><span class="shelf-status soon" data-i18n="st.soon">Bientôt disponible</span></a></li>
+        <li><a class="shelf-app" href="/fr/apps#yenni"><span class="icon"><img src="/assets/apps/yenni.png" alt="" width="96" height="96"></span><span class="shelf-name">Yenni</span><span class="shelf-desc" data-i18n="m.yn">L’histoire du Burkina Faso pour les enfants, racontée par la princesse Yennega.</span><span class="shelf-status soon" data-i18n="st.soon">Bientôt disponible</span></a></li>
+      </ul>
+      <p class="section-foot"><a class="link-quiet" href="/fr/apps"><span data-i18n="apps.more">Voir toutes nos applications</span></a></p>
     </div>
   </section>
 
   <section class="section" aria-labelledby="why-title">
     <div class="wrap">
-      <div class="section-head reveal">
-        <p class="label" data-i18n="why.label">Pourquoi FGA Innovations</p>
-        <h2 id="why-title" data-i18n-html="why.title">Un seul partenaire. Des réponses claires. <em>Aucune surprise.</em></h2>
+      <div class="section-head">
+        <h2 id="why-title" data-i18n-html="why.title">Un seul partenaire. Des réponses claires. Aucune surprise.</h2>
       </div>
       <div class="why">
-        <div class="reveal"><h3 data-i18n="w1.title">Une seule équipe pour tout</h3><p data-i18n="w1.desc">Développement, infrastructure et soutien sous un même toit. Fini les renvois entre fournisseurs.</p></div>
-        <div class="reveal"><h3 data-i18n="w2.title">Français et anglais</h3><p data-i18n="w2.desc">Nous travaillons avec vous dans la langue où votre équipe est le plus à l’aise.</p></div>
-        <div class="reveal"><h3 data-i18n="w3.title">Devis écrits</h3><p data-i18n="w3.desc">Vous connaissez la portée et le prix avant le début des travaux.</p></div>
-        <div class="reveal"><h3 data-i18n="w4.title">Vous gardez le contrôle</h3><p data-i18n="w4.desc">Votre code, vos comptes et votre documentation vous appartiennent.</p></div>
+        <div><h3 data-i18n="w1.title">Une seule équipe pour tout</h3><p data-i18n="w1.desc">Développement, infrastructure et soutien sous un même toit. Fini les renvois entre fournisseurs.</p></div>
+        <div><h3 data-i18n="w2.title">Français et anglais</h3><p data-i18n="w2.desc">Nous travaillons avec vous dans la langue où votre équipe est le plus à l’aise.</p></div>
+        <div><h3 data-i18n="w3.title">Devis écrits</h3><p data-i18n="w3.desc">Vous connaissez la portée et le prix avant le début des travaux.</p></div>
+        <div><h3 data-i18n="w4.title">Vous gardez le contrôle</h3><p data-i18n="w4.desc">Votre code, vos comptes et votre documentation vous appartiennent.</p></div>
       </div>
     </div>
   </section>
 
   <section class="section on-dark" id="contact" aria-labelledby="contact-title">
     <div class="wrap contact-grid">
-      <div class="reveal">
+      <div>
         <div class="section-head" style="margin-bottom:var(--space-7)">
-          <p class="label" data-i18n="contact.label">Contact</p>
-          <h2 id="contact-title" data-i18n-html="contact.title">Parlons de votre <em>projet.</em></h2>
+          <h2 id="contact-title" data-i18n-html="contact.title">Parlons de votre projet.</h2>
           <p data-i18n="contact.sub">Dites-nous ce qu’il vous faut : un nouveau site, une application, un réseau qui fonctionne, ou quelqu’un à appeler quand ce n’est pas le cas.</p>
         </div>
         <a class="mail-link" href="mailto:info@fga-innovations.com"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>info@fga-innovations.com</a>
         <p style="margin-top:var(--space-4);color:var(--on-night-muted)" data-i18n="contact.reply">Nous travaillons à distance avec des clients partout dans le monde, en français et en anglais. Nous répondons sous 2 jours ouvrables.</p>
       </div>
-      <form class="form glow-card reveal" id="contact-form" novalidate>
+      <form class="form panel" id="contact-form" novalidate>
         <div class="field-row">
           <div class="field"><label for="f-name" data-i18n="form.name">Nom</label>
             <input id="f-name" name="name" autocomplete="name" required aria-errormessage="f-name-err">
@@ -232,7 +226,7 @@
     </div>
   </div>
 </footer>
-<script src="/assets/site.js?v=20261106" defer></script>
-<script src="/assets/sphere.js?v=20261106" defer></script>
+<script src="/assets/site.js?v=20261205" defer></script>
+<script src="/assets/sphere.js?v=20261205" defer></script>
 </body>
 </html>
